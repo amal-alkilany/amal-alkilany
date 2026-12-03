@@ -2,7 +2,7 @@
 
 📊 **Data Analyst** | 🗄️ **SQL & BigQuery** | 📈 **Power BI** | 🤖 **Machine Learning**
 
-![Portfolio](https://img.shields.io/badge/Data_Analyst-Portfolio-blue)
+![Portfolio](https://img.shields.io/badge/Data_Analyst-Portfolio-blue) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black ) ![SQL](https://img.shields.io/badge/SQL-BigQuery-4285F4?style=flat&logo=googlebigquery&logoColor=white ) ![ML](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat)
 
 ---
 
