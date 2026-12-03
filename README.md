@@ -18,5 +18,5 @@ I am an aspiring Data Analyst passionate about transforming raw data into clear,
 
 * **Data Visualization & BI:** Power BI (DAX, Power Query, Data Modeling)
 * **Databases & Querying:** SQL, Google BigQuery, BigQuery ML
-* **Programming & Data Science:** Python (Pandas, NumPy, Exploratory Data Analysis) 👋
+
 
