@@ -2,7 +2,7 @@
 
 📊 **Data Analyst** | 🗄️ **SQL & BigQuery** | 📈 **Power BI** | 🤖 **Machine Learning**
 
-🔗 **Explore my work:** [GitHub Portfolio](https://github.com/amal-alkilany)
+![Portfolio](https://img.shields.io/badge/Data_Analyst-Portfolio-blue)
 
 ---
 
