@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi there, I'm Amal Alkilany 👋
 
-<!--
-**amal-alkilany/amal-alkilany** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 **Data Analyst** | 🗄️ **SQL & BigQuery** | 📈 **Power BI** | 🤖 **Machine Learning**
 
-Here are some ideas to get you started:
+🔗 **Explore my work:** [GitHub Portfolio](https://github.com/amal-alkilany)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👩‍💻 About Me
+
+I am an aspiring Data Analyst passionate about transforming raw data into clear, actionable business insights. Through hands-on training in data analytics and data science, I have built strong practical skills in querying databases, building interactive dashboards, and applying machine learning models.
+
+> *"Turning data into insights, and insights into smart decisions."*
+
+---
+
+### 🛠️ Tools & Technologies
+
+* **Data Visualization & BI:** Power BI (DAX, Power Query, Data Modeling)
+* **Databases & Querying:** SQL, Google BigQuery, BigQuery ML
+* **Programming & Data Science:** Python (Pandas, NumPy, Exploratory Data Analysis) 👋
+
