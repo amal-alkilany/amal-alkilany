@@ -8,7 +8,7 @@
 
 ### 👩‍💻 About Me
 
-I am an aspiring Data Analyst passionate about transforming raw data into clear, actionable business insights. Through hands-on training in data analytics and data science, I have built strong practical skills in querying databases, building interactive dashboards, and applying machine learning models.
+I am a **Data Analyst** passionate about transforming raw data into clear, actionable business insights. Through hands-on experience in data analytics and data science, I have built strong practical skills in querying databases, building interactive dashboards, and applying machine learning models.
 
 > *"Turning data into insights, and insights into smart decisions."*
 
@@ -16,7 +16,6 @@ I am an aspiring Data Analyst passionate about transforming raw data into clear,
 
 ### 🛠️ Tools & Technologies
 
-* **Data Visualization & BI:** Power BI (DAX, Power Query, Data Modeling)
+* **Data Visualization & BI:** Power BI (DAX, Power Query, Data Modeling), Excel
 * **Databases & Querying:** SQL, Google BigQuery, BigQuery ML
-
-
+* **Data Analysis & Cleaning:** Data Modeling, ETL Processes, Statistical Analysis
